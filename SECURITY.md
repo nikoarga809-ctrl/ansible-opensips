@@ -1,9 +1,7 @@
 # Security Policy
 
-## Supported Versions
-
-All available versions are eligible for security updates
+The @puppeteer/replay project takes security very seriously. Please use Chromium's process to report security issues.
 
 ## Reporting a Vulnerability
 
-For any security/vulnerability issues you may discover, please send us a full report at security@opensips.org.
+See https://www.chromium.org/Home/chromium-security/reporting-security-bugs/
